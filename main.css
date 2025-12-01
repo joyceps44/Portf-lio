@@ -18,7 +18,7 @@ body.darkmode {
     --primary-color: #3B3B98;
     --secondary-color: #9b59b6;
     --font-color: #f5f5f5;
-    --background-color: #1c1c1c;
+    --background-color: rgba(28, 28, 28, 0.906);
 
     --darkmode-btn-bg: #4a90e2;
     --darkmode-btn-color: #fff;
