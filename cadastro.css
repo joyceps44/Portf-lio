@@ -1,0 +1,96 @@
+/*form{
+    label{
+        display: block;
+    }
+}*/
+
+:root{
+    font-size: 62.5%;
+    --primary-color:#4a90e2;
+    --secondary-color:#24262f;
+    --font-color:#4e52a;
+    --background-color: #f5f5f5;
+    --darkmode-btn-bg: #3B3B98;
+    --darkmode-btn-color: #fff;
+} 
+
+.cadastro-container{
+    max-width: 50rem;
+    margin:4rem auto;
+    padding: 2rem;
+    background-color:var(--background-color);
+    border-radius: .75rem;
+    box-shadow: 0 0.4rem 1.2 rem rgba(0,0,0,0.1);
+
+    form{
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+
+        label{
+            display: flex;
+            flex-direction: column;
+            font-size: 1.6rem;
+            font-weight: 500;
+            color: var(--font-color);
+
+            input,textarea {
+                margin-top: .8rem;
+                padding: 1rem;
+                border: .1rem solid #ccc;
+                border-radius: .5rem;
+                font-size: 1.6rem;
+                transition: border-color .3s ease;
+
+                &:focus {
+                    border-color: var(--primary-color);
+                    outline: none;
+                }
+            }
+        }
+
+        button{
+            align-self: flex-start;
+            background-color: var(--primary-color);
+            color: #fff;
+            border: none;
+            border-radius: .5rem;
+            padding: 1rem 2rem;
+            font-size: 1.6rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color .3s ease;
+
+            &:hover {
+                background-color: #357abd;
+            }
+            
+        }
+    }
+}
+
+/*darkmode*/
+body.darkmode{
+    .cadastro-container{
+        background-color: var(--secondary-color);
+        color: var(--font-color);
+
+        form {
+            label{
+                color: var(--font-color);
+
+                input,textarea{
+                    background-color: rgba(255,255,255,.1);
+                    color: var(--font-color);
+                    border: .1rem solid var(--font-color);
+                }
+            }
+
+            button{
+                background-color:var(--darkmode-btn-bg) ;
+                color: var(--darkmode-btn-color);
+            }
+        }
+    }
+
+}
